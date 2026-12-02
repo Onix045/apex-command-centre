@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+/* Design tokens, taken from the Command Centre reference: near-black canvas, raised panels, red accent.
+   Use them as Tailwind classes, e.g. bg-surface, border-line, text-muted, bg-brand. */
+@theme {
+  --color-canvas: #0a0a0d;
+  --color-surface: #131318;
+  --color-line: #26262e;
+  --color-ink: #f4f4f6;
+  --color-muted: #9a9aa6;
+  --color-brand: #e0262f;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* Native form controls and scrollbars follow the dark theme. */
+:root {
+  color-scheme: dark;
+}
+
+/* Global base styles applied to every page. */
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-canvas text-ink font-sans antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-semibold tracking-tight;
+  }
+}

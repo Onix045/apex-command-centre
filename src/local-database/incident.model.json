@@ -1,0 +1,61 @@
+[
+  {
+    "id": "INC-1001",
+    "unitNumber": "TR-204",
+    "location": "Hwy 2 near Red Deer, AB",
+    "driverName": "Marco Silva",
+    "description": "Air leak, brakes locking intermittently",
+    "priority": "high",
+    "status": "open",
+    "workOrderId": null,
+    "createdAt": "2026-12-01T08:15:00.000Z",
+    "updates": [
+      { "at": "2026-12-01T08:15:00.000Z", "message": "Incident created from driver call" }
+    ]
+  },
+  {
+    "id": "INC-1002",
+    "unitNumber": "RF-118",
+    "location": "Calgary Logistics Park",
+    "driverName": "Priya Shah",
+    "description": "Reefer will not start, freight on board",
+    "priority": "high",
+    "status": "dispatched",
+    "workOrderId": null,
+    "createdAt": "2026-12-01T10:40:00.000Z",
+    "updates": [
+      { "at": "2026-12-01T10:40:00.000Z", "message": "Incident created from driver call" },
+      { "at": "2026-12-01T10:52:00.000Z", "message": "Mobile technician dispatched" }
+    ]
+  },
+  {
+    "id": "INC-1003",
+    "unitNumber": "TR-307",
+    "location": "Edmonton, AB",
+    "driverName": "Sam Okafor",
+    "description": "Tyre blowout on rear axle",
+    "priority": "medium",
+    "status": "resolved",
+    "workOrderId": "WO-2001",
+    "createdAt": "2026-11-30T16:05:00.000Z",
+    "updates": [
+      { "at": "2026-11-30T16:05:00.000Z", "message": "Incident created from driver call" },
+      { "at": "2026-11-30T16:20:00.000Z", "message": "Converted to work order WO-2001" },
+      { "at": "2026-12-01T09:00:00.000Z", "message": "Marked resolved after tyre replacement" }
+    ]
+  },
+  {
+    "id": "INC-1004",
+    "unitNumber": "TR-112",
+    "location": "Airdrie, AB",
+    "driverName": "Lee Tran",
+    "description": "Marker light out, roadside inspection due",
+    "priority": "low",
+    "status": "in-progress",
+    "workOrderId": null,
+    "createdAt": "2026-12-01T13:30:00.000Z",
+    "updates": [
+      { "at": "2026-12-01T13:30:00.000Z", "message": "Incident created from driver call" }
+    ]
+  }
+]

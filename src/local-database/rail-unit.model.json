@@ -1,0 +1,42 @@
+[
+  {
+    "id": "RF-118",
+    "location": "Calgary rail terminal",
+    "temperatureC": -12,
+    "setpointC": -18,
+    "fuelPercent": 22,
+    "batteryPercent": 58,
+    "status": "alert",
+    "note": "Temperature above setpoint, fuel low"
+  },
+  {
+    "id": "RF-204",
+    "location": "Edmonton rail terminal",
+    "temperatureC": -18,
+    "setpointC": -18,
+    "fuelPercent": 71,
+    "batteryPercent": 92,
+    "status": "ok",
+    "note": ""
+  },
+  {
+    "id": "RF-330",
+    "location": "Winnipeg rail yard",
+    "temperatureC": -9,
+    "setpointC": -18,
+    "fuelPercent": 48,
+    "batteryPercent": 34,
+    "status": "critical",
+    "note": "Cooling fault, technician requested"
+  },
+  {
+    "id": "RF-511",
+    "location": "Vancouver rail terminal",
+    "temperatureC": -18,
+    "setpointC": -18,
+    "fuelPercent": 90,
+    "batteryPercent": 88,
+    "status": "ok",
+    "note": ""
+  }
+]

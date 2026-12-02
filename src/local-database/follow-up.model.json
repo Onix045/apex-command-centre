@@ -1,0 +1,24 @@
+[
+  {
+    "id": "FU-1",
+    "source": "rail",
+    "refId": "RF-330",
+    "note": "Book technician visit for cooling fault",
+    "status": "open",
+    "createdAt": "2026-12-02T08:30:00.000Z",
+    "owner": null,
+    "dueAt": "2026-12-03T17:00:00.000Z",
+    "auto": false
+  },
+  {
+    "id": "FU-2",
+    "source": "rail",
+    "refId": "RF-118",
+    "note": "Confirm railroad hold release once fuel is topped up",
+    "status": "open",
+    "createdAt": "2026-12-02T09:10:00.000Z",
+    "owner": null,
+    "dueAt": "2026-12-05T17:00:00.000Z",
+    "auto": false
+  }
+]

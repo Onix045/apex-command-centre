@@ -1,0 +1,22 @@
+[
+  {
+    "id": "u2",
+    "name": "Alex Morgan",
+    "email": "alex.morgan@example.com",
+    "role": "Staff",
+    "title": "Developer",
+    "team": null,
+    "technicianId": "T-4",
+    "department": "Executive",
+    "phone": "+1 555 010 0100",
+    "location": "Calgary",
+    "timezone": "America/Edmonton",
+    "joinedAt": "2026-01-15",
+    "preferences": {
+      "companyNotices": true,
+      "teamNotices": true,
+      "directMessages": true,
+      "digest": "instant"
+    }
+  }
+]

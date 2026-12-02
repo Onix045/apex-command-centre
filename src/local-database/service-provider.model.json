@@ -1,0 +1,5 @@
+[
+  { "id": "SP-1", "name": "Prairie Roadside Ltd", "region": "Alberta", "services": ["Tyre", "Jump start", "Tow"] },
+  { "id": "SP-2", "name": "North Star Towing", "region": "Manitoba", "services": ["Tow", "Reefer repair"] },
+  { "id": "SP-3", "name": "Pacific Mobile Repair", "region": "British Columbia", "services": ["Tyre", "Brake", "Electrical"] }
+]

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "N-1",
+    "sender": "Maya Thompson",
+    "senderRole": "CEO",
+    "audience": "company",
+    "team": null,
+    "title": "Q4 targets are published",
+    "body": "Team targets for the quarter are in the shared folder. Please review your area by Friday and raise any blockers with your lead.",
+    "createdAt": "2026-12-02T08:00:00.000Z",
+    "read": false
+  },
+  {
+    "id": "N-2",
+    "sender": "Ravi Shah",
+    "senderRole": "CTO",
+    "audience": "company",
+    "team": null,
+    "title": "Telemetry gateway upgrade on Saturday",
+    "body": "The rail telemetry gateway is upgraded Saturday 02:00 to 04:00. Expect short gaps in reefer readings during that window.",
+    "createdAt": "2026-12-02T09:20:00.000Z",
+    "read": false
+  },
+  {
+    "id": "N-3",
+    "sender": "Dan Kowalski",
+    "senderRole": "Shop lead",
+    "audience": "team",
+    "team": "Apex Shop",
+    "title": "Brake chamber stock arrives Thursday",
+    "body": "The brake chamber order lands Thursday morning. Hold the two open jobs until it is on the shelf.",
+    "createdAt": "2026-12-02T10:05:00.000Z",
+    "read": false
+  },
+  {
+    "id": "N-4",
+    "sender": "Alex Morgan",
+    "senderRole": "OTR dispatch lead",
+    "audience": "team",
+    "team": "Apex OTR",
+    "title": "Prairie Roadside covers Alberta after hours",
+    "body": "From this week, Prairie Roadside takes after-hours Alberta dispatches. Day dispatches stay with North Star.",
+    "createdAt": "2026-12-02T11:30:00.000Z",
+    "read": false
+  },
+  {
+    "id": "N-5",
+    "sender": "Hannah Brooks",
+    "senderRole": "HR",
+    "audience": "company",
+    "team": null,
+    "title": "Holiday schedule posted",
+    "body": "The holiday coverage schedule is posted on the staff board. Swap requests go to your lead by December 10.",
+    "createdAt": "2026-12-01T16:00:00.000Z",
+    "read": false
+  },
+  {
+    "id": "N-6",
+    "sender": "Sofia Ramirez",
+    "senderRole": "PM",
+    "audience": "team",
+    "team": "Apex AI",
+    "title": "Assistant feedback review on Monday",
+    "body": "Please bring your top three questions from the assistant to Monday's review. We will prioritise the report changes from them.",
+    "createdAt": "2026-12-02T12:15:00.000Z",
+    "read": false
+  },
+  {
+    "id": "N-7",
+    "sender": "Lucas Ng",
+    "senderRole": "QA tester",
+    "audience": "company",
+    "team": null,
+    "title": "Invoice total mismatch found in staging",
+    "body": "Parts were priced twice on one test invoice. The fix is in review. Please avoid issuing invoices on the staging copy until it is merged.",
+    "createdAt": "2026-12-02T13:40:00.000Z",
+    "read": false
+  }
+]

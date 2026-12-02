@@ -1,0 +1,7 @@
+[
+  { "id": "P-1", "name": "Brake chamber, type 30", "sku": "BC-30", "stock": 4, "unitPrice": 145, "reorderLevel": 2 },
+  { "id": "P-2", "name": "Drive tyre 11R22.5", "sku": "TY-11R", "stock": 6, "unitPrice": 480, "reorderLevel": 4 },
+  { "id": "P-3", "name": "Reefer drive belt", "sku": "RB-220", "stock": 3, "unitPrice": 62, "reorderLevel": 3 },
+  { "id": "P-4", "name": "Air dryer cartridge", "sku": "AD-07", "stock": 1, "unitPrice": 118, "reorderLevel": 2 },
+  { "id": "P-5", "name": "Engine oil filter", "sku": "OF-14", "stock": 12, "unitPrice": 24, "reorderLevel": 5 }
+]
